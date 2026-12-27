@@ -1,0 +1,20 @@
+{
+  "name": "common-two-agents",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The same help agent built twice: a hand-written loop and the Claude Agent SDK",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "plain": "node plain-agent/index.js",
+    "sdk": "node sdk-agent/index.js",
+    "compare": "node compare.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.358",
+    "zod": "^4.6.7"
+  }
+}
